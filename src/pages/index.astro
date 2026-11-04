@@ -13,6 +13,7 @@ import Agendar from '../components/fechamento/Agendar.astro';
 import Rodape from '../components/fechamento/Rodape.astro';
 import WhatsAppFlutuante from '../components/fechamento/WhatsAppFlutuante.astro';
 import GoogleTag from '../components/GoogleTag.astro';
+import CqcPixel from '../components/CqcPixel.astro';
 import SeoHead from '../components/SeoHead.astro';
 import { emphasize } from '../utils/emphasis';
 import '../styles/home.css';
@@ -59,6 +60,7 @@ const markdownBold = (text: string) => emphasize(text.replace(/\*\*/g, ''), [...
     <link rel="preload" as="image" type="image/webp" media="(min-width: 761px)" imagesrcset={desktopHero.srcSet.attribute} imagesizes="100vw" fetchpriority="high" />
     <SeoHead title="Dr. Lúcio Moreira | Psiquiatra em BH e Nova Lima" description="O Dr. Lúcio Moreira é psiquiatra em Belo Horizonte e Nova Lima, oferecendo atendimento acolhedor. Agende sua consulta e cuide da sua saúde mental!" page="home" />
     <GoogleTag />
+    <CqcPixel />
   </head>
   <body id="inicio">
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>

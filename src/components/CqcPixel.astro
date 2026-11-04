@@ -1,0 +1,10 @@
+---
+// Pixel do CQC (conta do Dr. Lúcio, mesmo código do site antigo). Instalado em 04/11/2026 a pedido do usuário.
+// Guarda o gclid e as UTMs de quem chega pelo anúncio e os acrescenta aos links /t/ do CQC (botões de agendar e WhatsApp).
+// Se o pixel não carregar, os botões continuam levando ao link do CQC, só que sem esses dados.
+---
+<script is:inline>
+  window.cqc = window.cqc || {};
+  window.cqc.accountCode = 'f386fe32-e166-4696-a30f-3b44d24edb3d';
+</script>
+<script is:inline async src="https://api.cqc.onpromedia.com.br/pixel/cqc.js"></script>

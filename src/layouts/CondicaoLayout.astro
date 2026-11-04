@@ -11,6 +11,7 @@ import Agendar from '../components/fechamento/Agendar.astro';
 import Rodape from '../components/fechamento/Rodape.astro';
 import WhatsAppFlutuante from '../components/fechamento/WhatsAppFlutuante.astro';
 import GoogleTag from '../components/GoogleTag.astro';
+import CqcPixel from '../components/CqcPixel.astro';
 import SeoHead from '../components/SeoHead.astro';
 import { scheduleUrl, type ConditionKey } from '../content/condicoes';
 import '../styles/condicao.css';
@@ -48,6 +49,7 @@ const credentials = content.credentials as { icon: 'id' | 'cap' | 'building' | '
     <link rel="preload" as="image" type="image/webp" imagesrcset={heroImage.srcSet.attribute} imagesizes="(max-width: 760px) 300px, 440px" fetchpriority="high" />
     <SeoHead title={title} description={description} page={active} />
     <GoogleTag />
+    <CqcPixel />
   </head>
   <body id="inicio" class={`cond-variant-${variant}`}>
     <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
