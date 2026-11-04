@@ -17,7 +17,7 @@ def own_scripts(page):
     return [s for s in scripts if s not in google]
 
 SITE = Path(__file__).resolve().parent.parent
-SCHEDULE = 'https://api.cqc.onpromedia.com.br/t/2F04D22F'
+SCHEDULE = 'https://api.cqc.onpromedia.com.br/t/70D6C952'
 PAGES = {
     'tag': ('transtorno-de-ansiedade-generalizada-tag', 'Avaliação psiquiátrica da ansiedade generalizada'),
     'tdah': ('transtorno-de-deficit-de-atencao-e-hiperatividade-tdah', 'Avaliação psiquiátrica do TDAH'),

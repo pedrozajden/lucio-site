@@ -12,8 +12,8 @@ export type ConditionKey = (typeof conditionPages)[number]['key'];
 
 export const pageForArea = (area: number) => conditionPages.find(page => page.area === area);
 
-// Destino de todos os botões de agendamento das páginas de condição e do WhatsApp flutuante (informado pelo usuário em 13/10/2026).
-export const scheduleUrl = 'https://api.cqc.onpromedia.com.br/t/2F04D22F';
+// Destino de todos os botões de agendamento das páginas de condição e do WhatsApp flutuante (atualizado pelo usuário em 04/11/2026).
+export const scheduleUrl = 'https://api.cqc.onpromedia.com.br/t/70D6C952';
 
 // Ordem de exibição das áreas (posições em home.json → areas) no menu e nos cartões da Home: TDAH primeiro.
 export const areaOrder = [2, 0, 1, 3, 4, 5];

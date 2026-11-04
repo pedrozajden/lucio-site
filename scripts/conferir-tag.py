@@ -57,7 +57,7 @@ assert len(own_scripts(page)) == 2
 assert len(page.xpath('//main//img')) == 2
 assert not page.xpath('//*[contains(@class,"cond-emergency")]')
 assert not any(term in markup for term in ['wa.me','tintim.link','98998-0356','9541-0374'])
-SCHEDULE = 'https://api.cqc.onpromedia.com.br/t/2F04D22F'
+SCHEDULE = 'https://api.cqc.onpromedia.com.br/t/70D6C952'
 ctas = page.xpath('//a[contains(string(.),"Agende uma consulta")]')
 assert len(ctas) == 5 and all(a.get('href') == SCHEDULE for a in ctas)
 assert not [u for u in page.xpath('//a/@href') if u.startswith('http') and u != SCHEDULE]

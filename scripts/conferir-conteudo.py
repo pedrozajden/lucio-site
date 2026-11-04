@@ -73,7 +73,7 @@ assert len(page.xpath('//main//img')) == 2
 assert not any('composicao-editorial' in src for src in page.xpath('//img/@src'))
 assert len(page.xpath('//*[contains(@class,"cond-credentials")]//li')) == len(copy['credentials'])
 assert page.xpath('//meta[@name="robots"]/@content') == ['noindex, nofollow']
-SCHEDULE = 'https://api.cqc.onpromedia.com.br/t/2F04D22F'  # Link de agendamento informado pelo usuário em 13/10/2026.
+SCHEDULE = 'https://api.cqc.onpromedia.com.br/t/70D6C952'  # Link de agendamento atualizado pelo usuário em 04/11/2026.
 assert all(url.startswith('#') or url in ['/', '/#areas', SCHEDULE] for url in page.xpath('//main//a/@href'))  # Trilha de navegação e agendamento.
 for url in page.xpath('//a/@href'):
     if url == SCHEDULE: continue
