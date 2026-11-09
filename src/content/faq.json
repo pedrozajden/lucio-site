@@ -2,7 +2,7 @@
   {
     "question": "O que devo levar para a minha primeira consulta?",
     "answer": [
-      "Se você já fez tratamento psiquiátrico, leve o histórico: nomes dos medicamentos utilizados, períodos de uso e doses prescritas. Isso ajuda a compreender quais abordagens já foram testadas e como seu organismo respondeu a cada uma.",
+      "Se você já fez tratamento psiquiátrico, leve o histórico das medicações já utilizadas e por quanto tempo foram usadas. Isso ajuda a compreender quais abordagens já foram testadas e como seu organismo respondeu a cada uma.",
       "Exames de sangue recentes também auxiliam na avaliação global da sua saúde e evitam a repetição de exames desnecessários. Vale ainda anotar seus sintomas, mesmo os que pareçam pequenos ou sem relação direta, e preparar uma lista de dúvidas para a consulta."
     ]
   },
@@ -16,7 +16,7 @@
     "question": "São realizadas consultas online?",
     "answer": [
       "Sim. O atendimento online é uma opção para quem busca praticidade ou não consegue se deslocar até o consultório, seja pela rotina ou pela distância.",
-      "As receitas são emitidas em formato digital. Quando há prescrição de medicamentos de controle especial, a receita física é enviada para o seu endereço."
+      "As receitas são emitidas em formato digital. Quando necessário, a via física é enviada para o seu endereço."
     ]
   },
   {

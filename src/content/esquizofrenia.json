@@ -7,11 +7,15 @@
     },
     {
       "title": "Plano terapêutico individualizado",
-      "text": "Com base nessa avaliação, é elaborado um plano terapêutico individualizado, que pode incluir o uso de antipsicóticos de manutenção, ajustes de dose e orientações sobre hábitos de vida saudáveis, como regularidade do sono, alimentação equilibrada e suporte familiar."
+      "text": "Com base nessa avaliação, é elaborado um plano terapêutico individualizado, que pode incluir medicação de manutenção, ajustes no tratamento e orientações sobre hábitos de vida saudáveis, como regularidade do sono, alimentação equilibrada e suporte familiar."
     },
     {
       "title": "Família e acompanhamento próximo",
       "text": "A adesão ao tratamento é um dos pilares da estabilidade clínica. Por isso, o envolvimento da família e o acompanhamento próximo são fundamentais para detectar precocemente sinais de recaída e intervir a tempo."
     }
+  ],
+  "medication": [
+    "A medicação é o pilar do tratamento e ajuda a reduzir sintomas como alucinações, delírios e agitação. A escolha é individualizada, considerando a resposta e a tolerância de cada paciente.",
+    "O acompanhamento médico regular é essencial para avaliar a resposta, monitorar efeitos colaterais e garantir a adesão ao tratamento, que é um dos principais fatores para o sucesso terapêutico."
   ]
 }

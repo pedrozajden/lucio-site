@@ -15,11 +15,16 @@
     },
     {
       "title": "Plano terapêutico individualizado",
-      "text": "A partir dessa avaliação detalhada, é elaborado um plano terapêutico individualizado, que pode incluir o uso de estabilizadores de humor, ajuste de medicamentos, encaminhamento para psicoterapia e orientações sobre estilo de vida, como regularidade do sono, cessar o uso de substâncias e gestão do estresse."
+      "text": "A partir dessa avaliação detalhada, é elaborado um plano terapêutico individualizado, que pode incluir medicação, ajustes no tratamento, encaminhamento para psicoterapia e orientações sobre estilo de vida, como regularidade do sono, cessar o uso de substâncias e gestão do estresse."
     },
     {
       "title": "Confiança e continuidade",
       "text": "O acompanhamento se apoia em uma relação terapêutica pautada na confiança, empatia e escuta ativa, permitindo que o paciente se sinta seguro para relatar sintomas e ajustar o tratamento conforme necessário."
     }
+  ],
+  "medication": [
+    "A medicação é a base do tratamento e ajuda a prevenir oscilações intensas de humor. A escolha considera o perfil do paciente e a fase do transtorno.",
+    "Algumas medicações exigem cautela no transtorno bipolar e devem ser usadas sempre com supervisão médica, pois podem desencadear sintomas de euforia em alguns casos.",
+    "O acompanhamento regular é essencial para avaliar a resposta ao tratamento, fazer ajustes e monitorar possíveis efeitos adversos."
   ]
 }

@@ -186,3 +186,13 @@ Também: endereço canônico, Open Graph (imagem `public/assets/og-dr-lucio.jpg`
 
 ### Abertura da Home — subtítulo e formas de atendimento — 15/10/2026
 A pedido do usuário (opção A entre prévias): “Médico psiquiatra em Belo Horizonte e Nova Lima / Atendimento presencial e online” → “Médico psiquiatra” + lista “Atendimento online” e “Presencial em Belo Horizonte e Nova Lima”, com o mesmo peso e o online primeiro. Lema “Cuidar da mente é um ato de coragem.” em uma linha a partir de ~1024 px.
+
+## Remédios fora das páginas, pela política do Google Ads — 09/11/2026
+
+O Google Ads reprovou o anúncio da página de TDAH ("destino contém: ANFETAMINAS"; medicamentos controlados não são permitidos no Brasil). A pedido do usuário, as áreas de atuação deixam de citar nomes e classes de remédios. Revisão médica pendente. Os textos originais continuam em `src/content/originais/`.
+
+- **TDAH, card "Tratamento medicamentoso"** (ID029, tratamento.3, antes literal, com metilfenidato, anfetaminas e atomoxetina) → "Quando indicada, a medicação é definida após uma avaliação individual, considerando a idade, o histórico e as necessidades de cada paciente. / O acompanhamento médico regular é essencial para avaliar a resposta ao tratamento e fazer ajustes com segurança."
+- **Transtorno bipolar, card "Tratamento medicamentoso"** (tratamento.3, antes literal, com lítio, ácido valproico, lamotrigina e classes) → texto genérico sobre medicação, cautela e acompanhamento. Acompanhamento: "o uso de estabilizadores de humor, ajuste de medicamentos" → "medicação, ajustes no tratamento".
+- **Esquizofrenia, card "Tratamento medicamentoso"** (tratamento.3+4+5, antes literal, com haloperidol, risperidona, quetiapina e olanzapina) → texto genérico sobre medicação como pilar do tratamento e acompanhamento. Acompanhamento: "o uso de antipsicóticos de manutenção, ajustes de dose" → "medicação de manutenção, ajustes no tratamento".
+- **Depressão, TAG e Borderline, card "Tratamento medicamentoso":** retiradas as classes (antidepressivos, ISRS, IRSN, ansiolíticos, estabilizadores de humor, antipsicóticos) e os neurotransmissores; texto genérico sobre medicação individualizada e acompanhamento.
+- **FAQ (todas as páginas e dados estruturados):** "nomes dos medicamentos utilizados, períodos de uso e doses prescritas" → "o histórico das medicações já utilizadas e por quanto tempo foram usadas"; "Quando há prescrição de medicamentos de controle especial, a receita física é enviada" → "Quando necessário, a via física é enviada".

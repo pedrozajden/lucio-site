@@ -67,7 +67,7 @@ const sections: [string, string][] = [['sintomas', 'Sinais'], ['medico', 'O méd
         <article class="cond-treatment-card" data-reveal>
           <span class="cond-round-icon"><Icon name="medicine" /></span>
           <h3>Tratamento medicamentoso</h3>
-          <div class="cond-prose" data-original="tratamento.3+4+5"><Fragment set:html={original.tratamento[3]} /><Fragment set:html={original.tratamento[4]} /><Fragment set:html={original.tratamento[5]} /></div>
+          <div class="cond-prose" data-copy="medication">{content.medication.map(paragraph => <p>{paragraph}</p>)}</div>
         </article>
         <article class="cond-treatment-card" data-reveal>
           <span class="cond-round-icon"><Icon name="conversation" /></span>
