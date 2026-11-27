@@ -7,6 +7,7 @@ import heroPhoto from '../assets/dr-lucio-jaleco-retrato.jpg';
 import Icon from '../components/Icon.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import Duvidas from '../components/Duvidas.astro';
+import Avaliacoes from '../components/Avaliacoes.astro';
 import Agendar from '../components/fechamento/Agendar.astro';
 import Rodape from '../components/fechamento/Rodape.astro';
 import WhatsAppFlutuante from '../components/fechamento/WhatsAppFlutuante.astro';
@@ -15,6 +16,7 @@ import CqcPixel from '../components/CqcPixel.astro';
 import SeoHead from '../components/SeoHead.astro';
 import { scheduleUrl, type ConditionKey } from '../content/condicoes';
 import '../styles/condicao.css';
+import '../styles/texto-grande.css';
 
 interface Props {
   active: ConditionKey;
@@ -29,8 +31,8 @@ interface Props {
 }
 const { active, title, description, breadcrumb, titleMain, titleAccent, heroLead, sections, variant = 'a' } = Astro.props;
 
-// O índice ganha "Dúvidas" antes do último item (Agendar).
-const tocSections: [string, string][] = [...sections.slice(0, -1), ['duvidas', 'Dúvidas'], ...sections.slice(-1)];
+// O índice ganha "Avaliações" e "Dúvidas" antes do último item (Agendar).
+const tocSections: [string, string][] = [...sections.slice(0, -1), ['avaliacoes', 'Avaliações'], ['duvidas', 'Dúvidas'], ...sections.slice(-1)];
 // Mesmos parâmetros do <Image> da abertura, para o pré-carregamento usar os mesmos arquivos.
 const heroImage = await getImage({ src: heroPhoto, width: 920, height: 1060, widths: [460, 690, 920], format: 'webp', quality: 86 });
 const credentials = content.credentials as { icon: 'id' | 'cap' | 'building' | 'video'; label: string; value: string }[];
@@ -92,6 +94,8 @@ const credentials = content.credentials as { icon: 'id' | 'cap' | 'building' | '
       </nav>
 
       <slot />
+
+      <Avaliacoes />
 
       <Duvidas />
 

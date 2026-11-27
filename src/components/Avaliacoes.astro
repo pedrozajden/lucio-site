@@ -1,0 +1,60 @@
+---
+// Avaliações de pacientes no Doctoralia (copiadas à mão; fonte e critério em src/content/avaliacoes.json).
+// Usado no fim das páginas de condição, antes das Dúvidas.
+import dados from '../content/avaliacoes.json';
+const estrelas = [1, 2, 3, 4, 5];
+---
+<section id="avaliacoes" class="aval" aria-labelledby="avaliacoes-titulo">
+  <div class="aval-inner">
+    <div class="aval-heading">
+      <h2 id="avaliacoes-titulo">O que dizem os pacientes</h2>
+      <p class="aval-resumo">
+        <span class="aval-estrelas aval-estrelas-grandes" aria-hidden="true">{estrelas.map(() => <svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.1l-5.7 3.2 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>)}</span>
+        <span><strong>{dados.nota} de 5</strong> em {dados.total} avaliações no Doctoralia</span>
+      </p>
+    </div>
+    <ul class="aval-lista">
+      {dados.avaliacoes.map(item => <li class="aval-card">
+        <span class="aval-estrelas" role="img" aria-label="5 de 5 estrelas">{estrelas.map(() => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.1l-5.7 3.2 1.2-6.4-4.7-4.4 6.4-.8z"/></svg>)}</span>
+        <blockquote><p>“{item.texto}”</p></blockquote>
+        <p class="aval-autor"><strong>{item.nome}</strong><span>{item.tipo} · {item.data}</span></p>
+        <p class="aval-verificada"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Consulta verificada pelo Doctoralia</p>
+      </li>)}
+    </ul>
+    <a class="aval-link" href={dados.perfil} target="_blank" rel="noopener">Ver todas as {dados.total} avaliações no Doctoralia <span aria-hidden="true">↗</span></a>
+  </div>
+</section>
+<style>
+  .aval{padding:72px 0 16px;scroll-margin-top:calc(var(--shared-header-height,112px) + 72px)}
+  .aval-inner{width:min(1200px,calc(100% - 80px));margin-inline:auto}
+  .aval-heading{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:32px}
+  .aval-heading h2{font-family:Gotu,Georgia,serif;font-weight:400;font-size:clamp(30px,2.6vw,40px);line-height:1.35;color:#243c50;margin:0}
+  .aval-resumo{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0;font-family:Montserrat,Arial,sans-serif;font-size:17px;line-height:1.5;color:#3d5366}
+  .aval-resumo strong{color:#243c50}
+  .aval-estrelas{display:inline-flex;gap:2px;color:#f2b01e}
+  .aval-estrelas svg{width:18px;height:18px;fill:currentColor}
+  .aval-estrelas-grandes svg{width:26px;height:26px}
+  .aval-lista{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
+  .aval-card{display:flex;flex-direction:column;gap:14px;padding:26px 26px 22px;border-radius:24px;background:#fff;border:1px solid #dce6ed;box-shadow:0 10px 26px #213d530a}
+  .aval-card blockquote{flex:1;margin:0}
+  .aval-card blockquote p{margin:0;font-family:Montserrat,Arial,sans-serif;font-size:17px;line-height:1.7;color:#243c50}
+  .aval-autor{display:flex;flex-direction:column;margin:0;font-family:Montserrat,Arial,sans-serif;font-size:16px;line-height:1.5;color:#243c50}
+  .aval-autor span{font-size:14px;color:#5f7586}
+  .aval-verificada{display:flex;align-items:center;gap:8px;margin:0;padding-top:12px;border-top:1px solid #ebf0f4;font-family:Montserrat,Arial,sans-serif;font-size:13px;color:#386d92}
+  .aval-verificada svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  .aval-link{display:inline-flex;align-items:center;gap:8px;margin-top:26px;padding-bottom:4px;border-bottom:1px solid #a2b5c4;font-family:Montserrat,Arial,sans-serif;font-size:15px;font-weight:600;color:#243c50;text-decoration:none}
+  .aval-link:hover{color:#386d92;border-color:#386d92}
+  @media(max-width:1100px){.aval-inner{width:calc(100% - 56px)}.aval-lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:760px){
+    .aval{padding:56px 0 8px}
+    .aval-inner{width:calc(100% - 40px)}
+    .aval-heading{margin-bottom:22px}
+    .aval-heading h2{font-size:29px}
+    .aval-resumo{font-size:16px}
+    .aval-lista{grid-template-columns:minmax(0,1fr);gap:14px}
+    .aval-card{padding:22px 20px 18px;border-radius:20px}
+    .aval-card blockquote p{font-size:16px}
+    /* No celular, mostra 4 e deixa o link para o resto. */
+    .aval-card:nth-child(n+5){display:none}
+  }
+</style>

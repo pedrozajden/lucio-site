@@ -1,0 +1,51 @@
+/*
+  Celular com a fonte aumentada nas configurações (acessibilidade) ou tela muito estreita.
+  Com a fonte em 130% a 200%, o celular "encolhe" a largura útil da página (ex.: 375 px viram 250 px)
+  ou aumenta só as letras. Nos dois casos, nenhum texto pode sair da tela.
+  Este arquivo é carregado por último em todas as páginas.
+*/
+body{overflow-wrap:break-word}
+
+@media(max-width:760px){
+  /* Palavra que não cabe na linha quebra, em vez de vazar para fora. */
+  h1,h2,h3,h4,p,li,a,span,em,strong,small,address,blockquote,figcaption,summary,button,label,dt,dd{overflow-wrap:anywhere}
+
+  /* Textos que estavam presos numa linha só agora podem descer para a linha de baixo. */
+  .hero-copy h1,
+  .hero-specialty>span,
+  .credential-value,.credential-part,
+  .cond-credential-value,.cond-credential-part,
+  .consult-intro em,
+  .footer-brand>span,.cond-footer-brand>span,
+  .practical address>span:last-child,
+  .hero .registration-record,
+  .cond-hero-badge,
+  .cond-toc-label{white-space:normal}
+
+  /* Itens em grade e em linha podem encolher junto com a tela. */
+  .home-credentials ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .home-doctor,.home-consult,.doctor-grid{grid-template-columns:minmax(0,1fr)}
+  .home-button,.cond-button,.cond-contact-button{max-width:100%;white-space:normal;text-align:center}
+  .hero-secondary,.cond-secondary,.cond-text-link{max-width:100%;flex-wrap:wrap}
+  .home-credentials li,.credential-text,
+  .cond-credentials li,.cond-credentials li>*,
+  .hero-modes li,.hero-modes li>span,
+  .cond-modes li,.cond-modes li>*,
+  .cond-assurances li,.cond-assurances li>*,
+  .cond-highlight>*,.cond-emergency>*,.cond-treatment-note>*,
+  .consult-path li,.doctor-facts li,.doctor-facts li>*{min-width:0}
+
+  /* Selo com o nome do médico sobre a foto: cabe na largura da foto. */
+  .cond-hero-badge{max-width:calc(100% - 24px)}
+}
+
+/* Tela bem estreita (celular com fonte grande): uma coluna e títulos que acompanham a largura. */
+@media(max-width:340px){
+  .home-credentials ul{grid-template-columns:minmax(0,1fr)}
+  .home-credentials li:nth-child(n){border-left:0}
+  .home-credentials li+li{border-top:1px solid #dce6ed}
+  .hero-copy h1{font-size:clamp(24px,11vw,30px)}
+  .cond-hero h1{font-size:clamp(24px,10vw,30px)}
+  .cond-hero h1.cond-title-long{font-size:clamp(22px,8.6vw,29px)}
+  h2,.doctor-heading h2,.cond-doctor-profile h2,.consult-intro h2,.cond-contact h2{font-size:clamp(22px,9vw,29px)}
+}

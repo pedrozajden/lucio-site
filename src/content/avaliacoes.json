@@ -1,0 +1,16 @@
+{
+  "fonte": "Doctoralia, perfil do Dr. Lúcio Lourenço Moreira. Copiado à mão em 27/11/2026 (texto das pessoas mantido; só o nome encurtado para o primeiro nome ou as iniciais).",
+  "perfil": "https://www.doctoralia.com.br/lucio-lourenco-moreira/psiquiatra/belo-horizonte",
+  "nota": "5,0",
+  "total": 46,
+  "lidoEm": "2026-11-27",
+  "criterio": "Avaliações recentes, sem nome de remédio nem promessa de resultado (política do Google Ads e publicidade médica). Ficou fora, por isso: N.F.S., 04/11/2026 (cita a medicação).",
+  "avaliacoes": [
+    { "nome": "Aline", "data": "18 de novembro de 2026", "tipo": "Teleconsulta", "texto": "Médico acolhedor, escuta ativa, atendimento assertivo. Recomendo!" },
+    { "nome": "Lúcio C.", "data": "17 de novembro de 2026", "tipo": "Teleconsulta", "texto": "O Dr. Lúcio é muito atencioso, educado e compreensivo." },
+    { "nome": "B. G.", "data": "14 de novembro de 2026", "tipo": "Consultório em Nova Lima", "texto": "Profissional competente, entende muito da área e excelente pessoa." },
+    { "nome": "Valdileia", "data": "9 de outubro de 2026", "tipo": "Teleconsulta", "texto": "Consulta muito boa, recomendo. Médico atencioso e demonstra segurança." },
+    { "nome": "Ivar", "data": "22 de setembro de 2026", "tipo": "Teleconsulta", "texto": "Sinceramente eu queria ter encontrado ele antes, excelente profissional, te ouve, tenta entender, te dá opções de soluções e é sincero." },
+    { "nome": "C. A. H.", "data": "8 de setembro de 2026", "tipo": "Teleconsulta", "texto": "Muito atencioso, excelente nas explicações e demais esclarecimentos. Muito preparado. Excelente!" }
+  ]
+}
