@@ -1,7 +1,7 @@
 ---
 // Avaliações de pacientes no Doctoralia (copiadas à mão; fonte e critério em src/content/avaliacoes.json).
 // Usado no fim das páginas de condição, antes das Dúvidas, e na Home.
-// tema="escuro": faixa azul-escura com o monograma bem leve no fundo (Home), para não parecer com os cartões das áreas.
+// tema="escuro": faixa azul-escura com o monograma bem leve no fundo (usada na Home e nas páginas de condição).
 import dados from '../content/avaliacoes.json';
 interface Props { tema?: 'claro' | 'escuro' }
 const { tema = 'claro' } = Astro.props;
@@ -72,7 +72,7 @@ const estrelas = [1, 2, 3, 4, 5];
   .aval-escuro .aval-card{background:#ffffff12;border:1px solid #ffffff30;box-shadow:none;backdrop-filter:blur(2px)}
   .aval-escuro .aval-card::before{display:none}
   .aval-escuro .aval-card blockquote p{color:#eef4f8}
-  .aval-escuro .aval-autor{color:#fff}
+  .aval-escuro .aval-autor,.aval-escuro .aval-autor strong,.aval-escuro .aval-resumo strong{color:#fff}
   .aval-escuro .aval-autor span{color:#a9c0d1}
   .aval-escuro .aval-verificada{color:#b6d7ed;border-top-color:#ffffff24}
   .aval-escuro .aval-link{color:#fff;border-color:#ffffff66}

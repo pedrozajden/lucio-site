@@ -1,16 +1,16 @@
 {
-  "fonte": "Doctoralia, perfil do Dr. Lúcio Lourenço Moreira. Copiado à mão em 27/11/2026 (texto das pessoas mantido; só o nome encurtado para o primeiro nome ou as iniciais).",
+  "fonte": "Doctoralia, perfil do Dr. Lúcio Lourenço Moreira. Copiado à mão em 27/11/2026 (texto das pessoas mantido; só o nome encurtado para o primeiro nome ou as iniciais; trecho longo cortado em frase inteira).",
   "perfil": "https://www.doctoralia.com.br/lucio-lourenco-moreira/psiquiatra/belo-horizonte",
   "nota": "5,0",
   "total": 46,
   "lidoEm": "2026-11-27",
-  "criterio": "Avaliações recentes, sem nome de remédio nem promessa de resultado (política do Google Ads e publicidade médica). Ficou fora, por isso: N.F.S., 04/11/2026 (cita a medicação).",
+  "criterio": "Escolhidas entre as 20 mais recentes (15/04 a 18/11/2026) a pedido do dono: as que falam de escuta, acolhimento, explicação e análise cuidadosa, com variedade e sem repetir a mesma ideia. Fora: N.F.S. (04/11, cita a medicação: política do Google Ads e publicidade médica) e Rosilene (19/05, deu 4 estrelas). Na avaliação de E. C. ficou só a primeira frase (a segunda compara com outra psiquiatra). Boas de reserva: Célia (12/05, 'franco sem ser rude e muito ético'), Hanna (18/06, 'me senti bem acolhida'), Ana Frossard (23/06, 'te ouve, transmite confiança').",
   "avaliacoes": [
     { "nome": "Aline", "data": "18 de novembro de 2026", "tipo": "Teleconsulta", "texto": "Médico acolhedor, escuta ativa, atendimento assertivo. Recomendo!" },
-    { "nome": "Lúcio C.", "data": "17 de novembro de 2026", "tipo": "Teleconsulta", "texto": "O Dr. Lúcio é muito atencioso, educado e compreensivo." },
-    { "nome": "B. G.", "data": "14 de novembro de 2026", "tipo": "Consultório em Nova Lima", "texto": "Profissional competente, entende muito da área e excelente pessoa." },
-    { "nome": "Valdileia", "data": "9 de outubro de 2026", "tipo": "Teleconsulta", "texto": "Consulta muito boa, recomendo. Médico atencioso e demonstra segurança." },
     { "nome": "Ivar", "data": "22 de setembro de 2026", "tipo": "Teleconsulta", "texto": "Sinceramente eu queria ter encontrado ele antes, excelente profissional, te ouve, tenta entender, te dá opções de soluções e é sincero." },
-    { "nome": "C. A. H.", "data": "8 de setembro de 2026", "tipo": "Teleconsulta", "texto": "Muito atencioso, excelente nas explicações e demais esclarecimentos. Muito preparado. Excelente!" }
+    { "nome": "C. A. H.", "data": "8 de setembro de 2026", "tipo": "Teleconsulta", "texto": "Muito atencioso, excelente nas explicações e demais esclarecimentos. Muito preparado. Excelente!" },
+    { "nome": "E. C.", "data": "22 de junho de 2026", "tipo": "Teleconsulta", "texto": "Médico atencioso, acolhedor, fez uma análise detalhada do meu caso de TDAH." },
+    { "nome": "Jéssica", "data": "12 de maio de 2026", "tipo": "Consultório em Nova Lima", "texto": "Dr. Lúcio é muito empático, atencioso e competente. Além de excelente profissional, uma pessoa muito gentil e acolhedora." },
+    { "nome": "L. A. M.", "data": "22 de abril de 2026", "tipo": "Teleconsulta", "texto": "Excelente atendimento. Foi um espaço de escuta e esclarecimento." }
   ]
 }
