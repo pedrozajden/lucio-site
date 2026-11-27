@@ -1,10 +1,13 @@
 ---
 // Avaliações de pacientes no Doctoralia (copiadas à mão; fonte e critério em src/content/avaliacoes.json).
-// Usado no fim das páginas de condição, antes das Dúvidas.
+// Usado no fim das páginas de condição, antes das Dúvidas, e na Home.
+// tema="escuro": faixa azul-escura com o monograma bem leve no fundo (Home), para não parecer com os cartões das áreas.
 import dados from '../content/avaliacoes.json';
+interface Props { tema?: 'claro' | 'escuro' }
+const { tema = 'claro' } = Astro.props;
 const estrelas = [1, 2, 3, 4, 5];
 ---
-<section id="avaliacoes" class="aval" aria-labelledby="avaliacoes-titulo">
+<section id="avaliacoes" class:list={['aval', { 'aval-escuro': tema === 'escuro' }]} aria-labelledby="avaliacoes-titulo">
   <div class="aval-inner">
     <div class="aval-heading">
       <h2 id="avaliacoes-titulo">O que dizem os pacientes</h2>
@@ -58,5 +61,25 @@ const estrelas = [1, 2, 3, 4, 5];
     .aval-card blockquote p{font-size:16px}
     /* No celular, mostra 4 e deixa o link para o resto. */
     .aval-card:nth-child(n+5){display:none}
+  }
+  /* Versão escura (Home): faixa azul-escura de ponta a ponta, monograma no fundo e cartões translúcidos. */
+  .aval-escuro{position:relative;isolation:isolate;overflow:hidden;margin-top:40px;padding:84px 0 76px;border-radius:48px;background:radial-gradient(circle at 85% 0%,#36597380,transparent 55%),linear-gradient(140deg,#2b4c65 0%,#203b51 55%,#1a3145 100%)}
+  .aval-escuro::before{content:"";position:absolute;z-index:-1;left:-6%;top:50%;width:min(1100px,95vw);aspect-ratio:71.86/54.8;transform:translateY(-50%);background:url('/assets/monograma.svg') no-repeat center/contain;opacity:.022;filter:brightness(3)}
+  .aval-escuro .aval-inner{padding:0;border-radius:0;background:none}
+  .aval-escuro .aval-heading h2{color:#fff}
+  .aval-escuro .aval-resumo{color:#c9d9e5}
+  .aval-escuro .aval-resumo strong{color:#fff}
+  .aval-escuro .aval-card{background:#ffffff12;border:1px solid #ffffff30;box-shadow:none;backdrop-filter:blur(2px)}
+  .aval-escuro .aval-card::before{display:none}
+  .aval-escuro .aval-card blockquote p{color:#eef4f8}
+  .aval-escuro .aval-autor{color:#fff}
+  .aval-escuro .aval-autor span{color:#a9c0d1}
+  .aval-escuro .aval-verificada{color:#b6d7ed;border-top-color:#ffffff24}
+  .aval-escuro .aval-link{color:#fff;border-color:#ffffff66}
+  .aval-escuro .aval-link:hover{color:#b6d7ed;border-color:#b6d7ed}
+  @media(max-width:760px){
+    .aval-escuro{margin-top:24px;padding:52px 0 48px;border-radius:30px}
+    .aval-escuro::before{width:170vw;left:-40vw;top:30%}
+    .aval-escuro .aval-inner{width:calc(100% - 40px);padding:0}
   }
 </style>
