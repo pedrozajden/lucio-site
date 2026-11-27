@@ -1,13 +1,13 @@
 ---
 import { Image, getImage } from 'astro:assets';
 import mobilePhoto from '../assets/dr-lucio-jaleco-mobile.jpg';
-import reviewPhoto from '../assets/home-depoimentos.jpg';
 import shared from '../content/redesign.json';
 import home from '../content/home.json';
 import banner from '../assets/home-banner.png';
 import Icon from '../components/Icon.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import Duvidas from '../components/Duvidas.astro';
+import Avaliacoes from '../components/Avaliacoes.astro';
 import { areaOrder, pageForArea, scheduleUrl } from '../content/condicoes';
 import Agendar from '../components/fechamento/Agendar.astro';
 import Rodape from '../components/fechamento/Rodape.astro';
@@ -118,17 +118,7 @@ const markdownBold = (text: string) => emphasize(text.replace(/\*\*/g, ''), [...
           </div>
         </article>)}</div>
       </div></section>
-      <section id="depoimentos" class="home-reviews" aria-labelledby="reviews-title">
-        <div class="reviews-picture" data-parallax="reviews" aria-hidden="true"><Image src={reviewPhoto} width={1600} height={1043} widths={[800, 1600]} sizes="100vw" alt="" format="webp" quality={80} loading="lazy" /></div>
-        <div class="home-container reviews-content">
-          <div class="section-heading"><h2 id="reviews-title">Depoimentos</h2><p class="reviews-subtitle">Palavras gentis de pacientes satisfeitos</p></div>
-          <div class="reviews-stage">
-            <button type="button" class="review-arrow review-arrow-prev" data-review-direction="-1" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-            <div class="reviews-slider" role="region" aria-roledescription="carrossel" aria-label="Depoimentos capturados no site anterior" tabindex="0">{home.reviews.map((review, index) => <figure class="review-slide" aria-label={`Depoimento ${index + 1} de ${home.reviews.length}`}><blockquote><p>{review.text}</p></blockquote><figcaption>{review.author}</figcaption></figure>)}</div>
-            <button type="button" class="review-arrow review-arrow-next" data-review-direction="1" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
-          </div>
-        </div>
-      </section>
+      <Avaliacoes />
       <Duvidas />
       <Agendar />
     </main>
@@ -186,30 +176,6 @@ const markdownBold = (text: string) => emphasize(text.replace(/\*\*/g, ''), [...
         addEventListener('resize', updatePath, { passive: true });
         updatePath();
       }
-      const slider = document.querySelector<HTMLElement>('.reviews-slider')!;
-      const count = slider.children.length;
-      function moveReview(direction: number) {
-        const current = Math.round(slider.scrollLeft / slider.clientWidth);
-        slider.scrollTo({ left: ((current + direction + count) % count) * slider.clientWidth, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
-      }
-      document.querySelectorAll<HTMLButtonElement>('[data-review-direction]').forEach(button => button.addEventListener('click', () => moveReview(Number(button.dataset.reviewDirection))));
-      // Avança sozinho a cada 5 s; pausa com o mouse ou o foco sobre os depoimentos e reinicia após uso das setas.
-      const reviewsArea = slider.closest<HTMLElement>('.home-reviews')!;
-      let autoplay = 0;
-      let paused = false;
-      const startAutoplay = () => {
-        clearInterval(autoplay);
-        if (reducedMotion.matches) return;
-        autoplay = window.setInterval(() => { if (!paused && !document.hidden) moveReview(1); }, 5000);
-      };
-      reviewsArea.addEventListener('mouseenter', () => { paused = true; });
-      reviewsArea.addEventListener('mouseleave', () => { paused = false; startAutoplay(); });
-      reviewsArea.addEventListener('focusin', () => { paused = true; });
-      reviewsArea.addEventListener('focusout', () => { if (!reviewsArea.matches(':hover')) { paused = false; startAutoplay(); } });
-      slider.addEventListener('touchstart', startAutoplay, { passive: true });
-      document.querySelectorAll<HTMLButtonElement>('[data-review-direction]').forEach(button => button.addEventListener('click', startAutoplay));
-      startAutoplay();
-      slider.addEventListener('keydown', event => { if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') { event.preventDefault(); moveReview(event.key === 'ArrowRight' ? 1 : -1); } });
     </script>
   </body>
 </html>
