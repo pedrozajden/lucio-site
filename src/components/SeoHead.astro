@@ -27,8 +27,14 @@ const physician = {
     { '@type': 'PropertyValue', propertyID: 'CRM-MG', value: '82117' },
     { '@type': 'PropertyValue', propertyID: 'RQE', value: '57394' },
   ],
-  address: { '@type': 'PostalAddress', streetAddress: `${street}, Vila da Serra`, addressLocality: 'Nova Lima', addressRegion: 'MG', addressCountry: 'BR' },
+  address: { '@type': 'PostalAddress', streetAddress: `${street}, Vila da Serra`, addressLocality: 'Nova Lima', addressRegion: 'MG', postalCode: '34006-053', addressCountry: 'BR' },
   areaServed: ['Belo Horizonte', 'Nova Lima'],
+  // Dados do Perfil da Empresa no Google e do Doctoralia (conferidos em 27/11/2026).
+  telephone: '+55 31 98998-0356',
+  geo: { '@type': 'GeoCoordinates', latitude: -19.9862624, longitude: -43.9458023 },
+  openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '08:00', closes: '18:00' }],
+  hasMap: 'https://maps.google.com/?cid=1823344351886738293',
+  sameAs: ['https://maps.google.com/?cid=1823344351886738293', 'https://www.doctoralia.com.br/lucio-lourenco-moreira/psiquiatra/belo-horizonte'],
 };
 const faqPage = {
   '@type': 'FAQPage',

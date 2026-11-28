@@ -215,3 +215,9 @@
   .hero-modes li{align-items:flex-start;font-size:16px}
   .hero-modes svg{margin-top:2px}
 }
+
+/* Título principal: nome + especialidade e cidades no mesmo h1 (SEO), com a aparência de antes. */
+.hero-copy h1.hero-heading{margin-bottom:0}
+.hero-heading .hero-name{display:block;margin-bottom:.35em}
+.hero-heading .hero-specialty{display:block;letter-spacing:normal;max-width:none}
+.hero-heading .hero-specialty .hero-role{white-space:normal}

@@ -196,3 +196,15 @@ O Google Ads reprovou o anúncio da página de TDAH ("destino contém: ANFETAMIN
 - **Esquizofrenia, card "Tratamento medicamentoso"** (tratamento.3+4+5, antes literal, com haloperidol, risperidona, quetiapina e olanzapina) → texto genérico sobre medicação como pilar do tratamento e acompanhamento. Acompanhamento: "o uso de antipsicóticos de manutenção, ajustes de dose" → "medicação de manutenção, ajustes no tratamento".
 - **Depressão, TAG e Borderline, card "Tratamento medicamentoso":** retiradas as classes (antidepressivos, ISRS, IRSN, ansiolíticos, estabilizadores de humor, antipsicóticos) e os neurotransmissores; texto genérico sobre medicação individualizada e acompanhamento.
 - **FAQ (todas as páginas e dados estruturados):** "nomes dos medicamentos utilizados, períodos de uso e doses prescritas" → "o histórico das medicações já utilizadas e por quanto tempo foram usadas"; "Quando há prescrição de medicamentos de controle especial, a receita física é enviada" → "Quando necessário, a via física é enviada".
+
+## Segunda limpeza para o Google Ads e SEO local — 27/11/2026
+
+O bloqueio por "anfetaminas" continuou depois da limpeza de 09/11. Nenhum nome de remédio restava no site; o que ainda ligava o site a remédio controlado era a receita física enviada pelo correio junto com consulta online. A pedido do usuário. Revisão médica pendente.
+
+- **FAQ "São realizadas consultas online?"** (todas as páginas e dados estruturados): retirado o parágrafo "As receitas são emitidas em formato digital. Quando necessário, a via física é enviada para o seu endereço."
+- **Bloco "Agende uma consulta"** (todas as páginas): retirado o selo "Receitas emitidas em formato digital".
+- **Bio, "Dependência química"**: "no Centro de Atenção Psicossocial Álcool e Drogas (CAPS AD) de Nova Lima-MG" → "no CAPS AD de Nova Lima-MG".
+- **Home, "Como funciona a consulta"**: "Outros tratamentos e medicamentos / Também são considerados medicamentos em uso e tratamentos com outras especialidades" → "Outros tratamentos em andamento / Também são considerados os tratamentos em andamento, inclusive com outras especialidades".
+- **Home, depoimentos do site antigo**: retirados os slides 18 ("Não me entupiu de remédio…") e 19 ("…assertivo na prescrição dos medicamentos…"). Ficam 10. Os textos continuam em `src/content/originais/home.json`.
+- **Título principal da Home (h1)**: "Dr. Lúcio Moreira" + parágrafo "Médico psiquiatra" → um só h1 com "Dr. Lúcio Moreira" e "Médico psiquiatra em BH e Nova Lima" (mesma aparência).
+- **Dados estruturados (Physician)**: telefone (31) 98998-0356, CEP 34006-053, coordenadas, horário de segunda a sexta, 8h às 18h, link do mapa e do Doctoralia (Perfil da Empresa no Google e Doctoralia, 27/11/2026). O Doctoralia lista também um consultório na Savassi (Rua Paraíba, 1352, sala 301); o usuário decidiu manter só Nova Lima.
